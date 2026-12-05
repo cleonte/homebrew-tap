@@ -5,22 +5,22 @@ class GoIpcalc < Formula
 
   on_macos do
     on_arm do
-      url "https://gitlab.com/api/v4/projects/ipcalc%2Fgo-ipcalc/packages/generic/ipcalc/1.2.0/ipcalc_1.2.0_darwin_arm64.tar.gz"
-      sha256 "6ef5c8c17a06f29fb82d5bd75e9b266e357ce421fd389f1d30f3897b8842aaf4"
+      url "https://gitlab.com/api/v4/projects/ipcalc%2Fgo-ipcalc/packages/generic/ipcalc/1.2.1/ipcalc_1.2.1_darwin_arm64.tar.gz"
+      sha256 "dfae4f12584aed03f9d02f5c50f7a7c52ccb39f45ed81571e395162f5814e499"
     end
     on_intel do
-      url "https://gitlab.com/api/v4/projects/ipcalc%2Fgo-ipcalc/packages/generic/ipcalc/1.2.0/ipcalc_1.2.0_darwin_amd64.tar.gz"
-      sha256 "a347b413fd4d93896046c762e4c91e4a0290f70d2e7c7c4cfeb808568078d785"
+      url "https://gitlab.com/api/v4/projects/ipcalc%2Fgo-ipcalc/packages/generic/ipcalc/1.2.1/ipcalc_1.2.1_darwin_amd64.tar.gz"
+      sha256 "6dc2ad6a22990c2947691e167bebb8214a67ab95b30db06c02db2ff54de490eb"
     end
   end
   on_linux do
     on_arm do
-      url "https://gitlab.com/api/v4/projects/ipcalc%2Fgo-ipcalc/packages/generic/ipcalc/1.2.0/ipcalc_1.2.0_linux_arm64.tar.gz"
-      sha256 "2f02483d2ecacbaa15bd2a1b4a45f4bc20995d2824e55c4238c47e7746a2b152"
+      url "https://gitlab.com/api/v4/projects/ipcalc%2Fgo-ipcalc/packages/generic/ipcalc/1.2.1/ipcalc_1.2.1_linux_arm64.tar.gz"
+      sha256 "734905c054cb2a423b25305717c904c50a35b0c9fdf6bea574fea6926704c4f4"
     end
     on_intel do
-      url "https://gitlab.com/api/v4/projects/ipcalc%2Fgo-ipcalc/packages/generic/ipcalc/1.2.0/ipcalc_1.2.0_linux_amd64.tar.gz"
-      sha256 "f0eb668a4771ed52a1addefa2a7fcff924df0eb717853e22a4d5df26e6c10369"
+      url "https://gitlab.com/api/v4/projects/ipcalc%2Fgo-ipcalc/packages/generic/ipcalc/1.2.1/ipcalc_1.2.1_linux_amd64.tar.gz"
+      sha256 "1a47c97eaf4098a085fce8131b0757036144032b33d02d776b7e27cd64b2b97e"
     end
   end
 
